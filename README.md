@@ -7,8 +7,6 @@
 
 > Building with AI. Exploring what's next.
 
-一名拥有多年游戏研发经验的工程师，专注于游戏工程、AI 驱动的软件开发，以及 Agent 系统探索。
-
 我相信 AI 不只是一个辅助编程工具，而是一种全新的软件生产力。
 
 正在从传统 Software Engineering 走向 AI Native Development，探索如何让多个 AI Agent 协作、让复杂工程变得更加自动化，以及如何独立构建真正有价值的产品。
