@@ -68,22 +68,6 @@ A Unity game development framework built with GameFramework, HybridCLR and YooAs
 
 ---
 
-## 💻 Tech Stack
-
-**Game Development**
-
-`Unity` `C#` `Unreal Engine` `Godot` `URP`
-
-**AI & Agent**
-
-`Claude Code` `Codex` `AI Agents` `MCP` `Harness Engineering`
-
-**Engineering**
-
-`Python` `Git` `Jenkins` `CI/CD` `HybridCLR` `YooAsset`
-
----
-
 ## 🌱 Current Mindset
 
 - Build systems, not just features.
