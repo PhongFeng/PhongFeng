@@ -7,9 +7,7 @@
 
 > Building with AI. Exploring what's next.
 
-我相信 AI 不只是一个辅助编程工具，而是一种全新的软件生产力。
-
-正在从传统 Software Engineering 走向 AI Native Development，探索如何让多个 AI Agent 协作、让复杂工程变得更加自动化，以及如何独立构建真正有价值的产品。
+从传统 Software Engineering 走向 AI Native Development，探索如何让多个 AI Agent 协作、让复杂工程变得更加自动化，以及如何独立构建真正有价值的产品。
 
 ---
 
@@ -27,7 +25,7 @@
 
 **02. Game Development**
 
-多年 Unity 游戏研发经验，持续探索 AI 与游戏开发的结合。
+多年游戏研发经验，持续探索 AI 与游戏开发的结合。
 
 - Unity / C# / Game Architecture
 - Game Framework & Tooling
