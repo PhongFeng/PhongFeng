@@ -74,9 +74,5 @@ A Unity game development framework built with GameFramework, HybridCLR and YooAs
 - Stay curious, keep experimenting.
 
 **The future belongs to those who can build with AI.**
-
----
-
-🌐 [Agentrib](https://agentrib.com) · [GitHub](https://github.com/PhongFeng)
   
 ![Skills](https://skillicons.dev/icons?i=unity,cs,unreal,py,lua,cpp,github,blender,jenkins)  
