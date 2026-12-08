@@ -47,7 +47,7 @@
 
 ## 🛠️ Featured Projects
 
-### [Agentrib](https://github.com/PhongFeng/Agentrib)
+### [Agentrib](https://agentrib.com)
 **Cross-Agent Orchestration**
 
 Exploring a unified orchestration layer for multiple AI coding agents.
